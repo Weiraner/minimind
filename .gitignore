@@ -1,0 +1,47 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs / temp
+*.log
+logs/
+tmp/
+temp/
+
+# Training outputs / checkpoints
+out/
+output/
+outputs/
+runs/
+checkpoints/
+ckpt/
+wandb/
+tensorboard/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Existing local artifacts
+website/
+docs-minimind/
